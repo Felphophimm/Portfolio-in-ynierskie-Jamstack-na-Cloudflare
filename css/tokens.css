@@ -1,0 +1,31 @@
+/* Zmienne CSS (Custom Properties) definiujące kolory, typografię i wymiary */
+:root {
+  /* Motyw jasny (domyślny) */
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --border: #e2e8f0;
+  --radius: 12px;
+  --container: 1120px;
+
+  /* Skalowanie fontów (fluid typography) za pomocą funkcji clamp() */
+  --fs-h1: clamp(2rem, 4vw + 1rem, 3.25rem);
+  --fs-h2: clamp(1.5rem, 2.5vw + 0.75rem, 2.25rem);
+  --fs-body: clamp(1rem, 0.5vw + 0.9rem, 1.125rem);
+}
+
+/* Automatyczne przełączenie na motyw ciemny zgodnie z ustawieniami systemu */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #60a5fa;
+    --accent-hover: #93c5fd;
+    --border: #1e293b;
+  }
+}

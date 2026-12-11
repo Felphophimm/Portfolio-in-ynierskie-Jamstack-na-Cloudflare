@@ -1,0 +1,47 @@
+/* Ujednolicenie modelu pudełkowego (box-sizing) dla wszystkich elementów */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Płynne przewijanie do kotwic na stronie */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Podstawowe ustawienia typografii i tła strony */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Wyśrodkowany kontener główny o maksymalnej szerokości */
+.container {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+}
+
+/* Szkielet strony oparty na CSS Grid: nagłówek, treść główna, stopka */
+.page-shell {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+/* Responsywna siatka kart (CSS Grid + auto-fit + minmax) bez bibliotek zewnętrznych */
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 1.5rem;
+}
+
+/* Dwukolumnowy układ sekcji (np. formularz i dane kontaktowe) */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 2rem;
+  align-items: start;
+}

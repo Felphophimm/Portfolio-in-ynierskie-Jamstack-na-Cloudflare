@@ -1,0 +1,136 @@
+/* Przyklejony nagłówek nawigacji */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Pasek nawigacyjny */
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+
+/* Nazwa / logo w nagłówku */
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+/* Lista linków nawigacji */
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+}
+
+/* Podświetlenie aktywnej strony oraz najechania kursorem */
+.nav-list a:hover,
+.nav-list a[aria-current="page"] {
+  color: var(--accent);
+}
+
+/* Wyraźny wskaźnik fokusu klawiaturowego (ważne dla dostępności WCAG / Lighthouse) */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Główny obszar treści */
+main {
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+h1 {
+  font-size: var(--fs-h1);
+  line-height: 1.15;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: var(--fs-h2);
+  line-height: 1.25;
+}
+
+.lead {
+  color: var(--muted);
+  max-width: 65ch;
+}
+
+/* Karta projektu lub modułu */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Selektor :has() — wyróżnia kartę, gdy wewnątrz niej jest aktywny lub najechany link */
+.card:has(a:hover),
+.card:has(a:focus-visible) {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* Tagi technologii w karcie */
+.badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.badge-list li {
+  font-size: 0.85rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+/* Główny przycisk akcji */
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.7rem 1.25rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+}
+
+/* Stopka serwisu */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-block: 1.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
