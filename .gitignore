@@ -1,0 +1,13 @@
+# Pliki tymczasowe systemów operacyjnych (macOS, Windows)
+.DS_Store
+Thumbs.db
+
+# Pliki tymczasowe i logi z pracy lokalnej
+*.tmp
+*.log
+
+# Pliki środowiskowe i dane wrażliwe (hasła, klucze API, sekrety)
+.env
+.env.*
+!.env.example
+.dev.vars
