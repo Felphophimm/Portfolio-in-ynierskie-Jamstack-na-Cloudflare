@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Deklaracja języka dokumentu ułatwia indeksowanie SEO i obsługę przez czytniki ekranowe -->
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <!-- Ustawienie viewportu niezbędne dla responsywności (RWD) oraz audytu Lighthouse Mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio inżynierskie w architekturze Jamstack zbudowane w oparciu o HTML5, CSS Grid i Cloudflare Pages.">
+  <title>Strona główna | Portfolio Inżynierskie</title>
+
+  <!-- Dołączenie arkuszy stylów w kolejności: zmienne (tokeny), układ siatki, style komponentów -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Główny kontener układu strony (CSS Grid: nagłówek, treść główna, stopka) -->
+  <div class="page-shell">
+
+    <!-- Przyklejony nagłówek nawigacji wspólny dla wszystkich podstron -->
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="index.html">Nazar Chebotko · Portfolio</a>
+        <nav aria-label="Nawigacja główna">
+          <ul class="nav-list">
+            <!-- Atrybut aria-current="page" wskazuje aktualnie otwartą podstronę (ważne dla dostępności) -->
+            <li><a href="index.html" aria-current="page">Strona główna</a></li>
+            <li><a href="about.html">O mnie i umiejętności</a></li>
+            <li><a href="projects.html">Projekty</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Główna treść strony -->
+    <main class="container">
+      <!-- Sekcja powitalna (Hero) -->
+      <section aria-labelledby="hero-title">
+        <h1 id="hero-title">Portfolio inżynierskie Jamstack</h1>
+        <p class="lead">
+          Lekki, szybki i responsywny serwis statyczny zbudowany w czystym HTML5 oraz CSS Grid,
+          wdrażany automatycznie na platformie Cloudflare Pages.
+        </p>
+        <p>
+          <a class="btn" href="projects.html">Zobacz projekty</a>
+        </p>
+      </section>
+
+      <!-- Sekcja wyróżnionych obszarów oparta na responsywnej siatce CSS Grid (.grid-cards) -->
+      <section aria-labelledby="featured-title" style="margin-top: 3rem;">
+        <h2 id="featured-title">Wybrane obszary i projekty</h2>
+        <div class="grid-cards">
+          <article class="card">
+            <h3>Systemy i sieci komputerowe</h3>
+            <p>Konfiguracja środowisk Linux, analiza ruchu sieciowego oraz podstawy administracji serwerami.</p>
+            <ul class="badge-list">
+              <li>Linux</li>
+              <li>Wireshark</li>
+              <li>Packet Tracer</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Programowanie i bazy danych</h3>
+            <p>Aplikacje konsolowe i obiektowe, projektowanie relacyjnych baz danych oraz zapytania T-SQL.</p>
+            <ul class="badge-list">
+              <li>Python</li>
+              <li>C#</li>
+              <li>MS SQL Server</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Nowoczesny frontend Jamstack</h3>
+            <p>Semantyczny kod HTML5, siatki CSS Grid bez frameworków, motywy jasny/ciemny oraz hosting brzegowy.</p>
+            <ul class="badge-list">
+              <li>HTML5</li>
+              <li>CSS Grid</li>
+              <li>Cloudflare Pages</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Stopka dokumentu -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>Nazar Chebotko · Portfolio inżynierskie · Tworzenie stron internetowych oraz systemy zarządzania treścią  (2026/2027)</p>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
